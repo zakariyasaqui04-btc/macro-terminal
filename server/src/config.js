@@ -20,9 +20,6 @@ export const config = {
     provider: (process.env.CROSS_ASSET_PROVIDER || 'yahoo').toLowerCase(),
     twelveDataKey: process.env.TWELVE_DATA_API_KEY || '',
   },
-  crypto: {
-    coingeckoKey: process.env.COINGECKO_API_KEY || '',
-  },
   macro: {
     fredKey: process.env.FRED_API_KEY || '',
   },
@@ -81,14 +78,7 @@ export const HOT_IF_BELOW = [
   'unemployment rate', 'jobless claims', 'initial claims', 'continuing claims',
 ];
 
-// =============================== FASE 2 ===============================
-
-// News: default keyless = RSS (NEWS_PROVIDER=rss). Con CRYPTOPANIC_API_KEY +
-// NEWS_PROVIDER=cryptopanic si ottengono sentiment reali e filtro per coin (legacy crypto).
-export const NEWS = {
-  provider: (process.env.NEWS_PROVIDER || 'rss').toLowerCase(),
-  cryptopanicKey: process.env.CRYPTOPANIC_API_KEY || '',
-};
+// =============================== NEWS ===============================
 
 // Feed RSS forex / mercati / macro (keyless). Se uno cade, gli altri reggono.
 export const NEWS_FEEDS = [
@@ -108,11 +98,3 @@ export const NEWS_SENTIMENT = {
   positive: ['surge', 'rally', 'soar', 'gain', 'bullish', 'jump', 'rebound', 'record high', 'beat', 'strong', 'optimism', 'risk-on', 'breakout'],
   negative: ['crash', 'plunge', 'drop', 'slump', 'sell-off', 'bearish', 'tumble', 'fear', 'recession', 'weak', 'miss', 'risk-off', 'fall', 'slide'],
 };
-
-// Derivati (Binance USDⓈ-M, pubblico, keyless). symbol = nostro, binance = ticker perp.
-export const DERIV_SYMBOLS = [
-  { symbol: 'BTC', binance: 'BTCUSDT' },
-  { symbol: 'ETH', binance: 'ETHUSDT' },
-  { symbol: 'SOL', binance: 'SOLUSDT' },
-  { symbol: 'UNI', binance: 'UNIUSDT' },
-];
