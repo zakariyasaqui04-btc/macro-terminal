@@ -1,0 +1,21 @@
+{
+  "name": "crypto-news-terminal-server",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "description": "Backend aggregatore/proxy: API key solo qui, adapter per ogni fonte, cache aggressiva, WebSocket prezzi.",
+  "main": "src/index.js",
+  "scripts": {
+    "dev": "node --watch src/index.js",
+    "start": "node src/index.js"
+  },
+  "dependencies": {
+    "cors": "^2.8.5",
+    "dotenv": "^16.4.5",
+    "express": "^4.21.2",
+    "fast-xml-parser": "^4.5.1",
+    "luxon": "^3.5.0",
+    "node-cache": "^5.1.2",
+    "ws": "^8.18.0"
+  }
+}

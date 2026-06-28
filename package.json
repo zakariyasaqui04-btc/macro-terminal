@@ -1,0 +1,18 @@
+{
+  "name": "crypto-news-terminal",
+  "version": "0.1.0",
+  "private": true,
+  "description": "Dashboard news/dati ad alto impatto per trading crypto (EUR) + XAU/USD. Terminale stile pro, ora di Roma.",
+  "type": "module",
+  "scripts": {
+    "dev": "concurrently -k -n server,client -c blue,magenta \"npm:dev:server\" \"npm:dev:client\"",
+    "dev:server": "npm --prefix server run dev",
+    "dev:client": "npm --prefix client run dev",
+    "build": "npm --prefix client run build",
+    "start": "npm --prefix server run start",
+    "install:all": "npm install && npm --prefix server install && npm --prefix client install"
+  },
+  "devDependencies": {
+    "concurrently": "^9.1.0"
+  }
+}
